@@ -1,0 +1,20 @@
+# installed or rebuilt automatically
+node_modules/
+.next/
+out/
+preview/
+*.tsbuildinfo
+__pycache__/
+venv/
+.DS_Store
+.env*
+
+# large render files, recreated by the scripts in film/
+film/tex/
+film/frames*/
+film/old/
+film/stills/
+*.blend
+*.log
+/assets/
+/renders/
